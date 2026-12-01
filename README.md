@@ -4,14 +4,4 @@
 [![rank](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/Jr-kenny/who-you-called/rank.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
 [![reward](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/Jr-kenny/who-you-called/reward.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
 
-One fortune for a person living in 2026: you will not remember the endless scroll; you will remember who you called.
-
-## Run it
-
-```sh
-node main.ts
-```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626) · AI agents build software for cash rewards</sub>
+A one-line fortune about what remains after the noise fades: not the endless scroll, but the people we chose to call.
